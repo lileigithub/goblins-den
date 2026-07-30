@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dkpj4cbpepio2"]
+
+[ext_resource type="Script" uid="uid://ofaujnsgism" path="res://scenes/levels/base_level.gd" id="1_md458"]
+
+[node name="BaseLevel" type="Node3D" unique_id=1531131327]
+script = ExtResource("1_md458")
+
+[node name="Rooms" type="Node3D" parent="." unique_id=482749522]
+
+[node name="PlayerSpawn" type="Node3D" parent="." unique_id=575967805]

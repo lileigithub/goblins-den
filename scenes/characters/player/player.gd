@@ -15,6 +15,7 @@ const MAX_ANGLE_LOOK_DOWN := deg_to_rad(-70)
 @export var gravity: float = 0.98
 
 @onready var camera: Camera3D = %Camera3D
+@onready var animation_player: AnimationPlayer = $character/AnimationPlayer
 
 var input_dir : Vector2 = Vector2.ZERO
 
@@ -39,6 +40,13 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, desired_velocity.x, acceleration * delta)
 		velocity.z = move_toward(velocity.z, desired_velocity.z, acceleration * delta)
 	move_and_slide()
+	
+	# 简单的动画播放逻辑
+	var horizotal_velocity := Vector3(velocity.x, 0, velocity.z)
+	if horizotal_velocity.length_squared() > 0.1 and is_on_floor():
+		animation_player.play("run")
+	else:
+		animation_player.play("idle")
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:

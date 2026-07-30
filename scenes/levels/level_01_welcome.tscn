@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dx2et7cdjjdv6"]
+
+[ext_resource type="PackedScene" uid="uid://dkpj4cbpepio2" path="res://scenes/levels/base_level.tscn" id="1_n1503"]
+[ext_resource type="PackedScene" uid="uid://cj0lnse1foqdt" path="res://scenes/rooms/entrance.tscn" id="2_0mf82"]
+[ext_resource type="PackedScene" uid="uid://c1sus7u2yci7o" path="res://scenes/rooms/foyer.tscn" id="3_iemd2"]
+
+[node name="Level-01-Welcome" unique_id=1531131327 instance=ExtResource("1_n1503")]
+
+[node name="Foyer" parent="Rooms" parent_id_path=PackedInt32Array(482749522) index="0" unique_id=1895391362 instance=ExtResource("3_iemd2")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -13)
+
+[node name="Entrance" parent="Rooms" parent_id_path=PackedInt32Array(482749522) index="1" unique_id=96414208 instance=ExtResource("2_0mf82")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="PlayerSpawn" parent="." index="1" unique_id=575967805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7913836)
